@@ -1,9 +1,7 @@
 # Line-Follower-Robot
 PID Algorithm
 
-================================================================
                     MATERIALS / COMPONENTS
-================================================================
 - Arduino Uno
 - QTR-8A Line Follower Sensor (8 analog sensors)
 - DRV8833 Motor Driver
@@ -11,9 +9,8 @@ PID Algorithm
 - 2x Lithium Battery 3.7V (in series = 7.4V)
 - 1x Push Button
 
-================================================================
            ARDUINO UNO --> QTR-8A SENSOR PIN ASSIGNMENT
-================================================================
+
 Arduino A0  -->  QTR-8A D8
 Arduino A1  -->  QTR-8A D7
 Arduino A2  -->  QTR-8A D6
@@ -26,9 +23,9 @@ Arduino D8  -->  QTR-8A IR (Emitter)
 Arduino 5V  -->  QTR-8A VCC
 Arduino GND -->  QTR-8A GND
 
-================================================================
+
            ARDUINO UNO --> DRV8833 PIN ASSIGNMENT
-================================================================
+
 Arduino D9  -->  DRV8833 IN1  (Right Motor A)
 Arduino D6  -->  DRV8833 IN2  (Right Motor B)
 Arduino D5  -->  DRV8833 IN3  (Left Motor A)
