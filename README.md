@@ -56,14 +56,18 @@ DRV8833 OUT3 + OUT4  -->  Left DC Motor
                PUSH BUTTON
 
 Button Leg 1  -->  Arduino D2
+
 Button Leg 2  -->  Arduino GND
+
 (No resistor needed - code uses INPUT_PULLUP)
 
 
                POWER
 
 2x 3.7V Battery in series (7.4V)  -->  Arduino VIN
+
 2x 3.7V Battery in series (7.4V)  -->  DRV8833 VM
+
 Arduino GND and DRV8833 GND must share COMMON GND
 
 created by: Ken Harvey Mangubat
